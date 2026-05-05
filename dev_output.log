@@ -1,0 +1,12 @@
+
+> admin-dashboard@0.1.0 dev /app
+> next dev
+
+▲ Next.js 16.2.4 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 1015ms
+
+○ Compiling /login ...
+ GET /login 200 in 6.1s (next.js: 5.1s, application-code: 1077ms)
+ GET / 200 in 865ms (next.js: 792ms, application-code: 73ms)
