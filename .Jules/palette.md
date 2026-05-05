@@ -1,0 +1,3 @@
+## 2025-05-14 - [Keyboard Navigation & Screen Reader Context]
+**Learning:** In dashboards with dark sidebars, standard browser focus indicators are often invisible. Explicit `focus-visible` styles with high contrast (like `ring-white` on `bg-gray-900`) are essential for keyboard accessibility. Additionally, purely visual trend indicators (like green/red badges) require descriptive `aria-label`s to convey their meaning to screen reader users.
+**Action:** Always include high-contrast `focus-visible` rings for interactive elements in dark-themed components and ensure all color-coded status indicators have corresponding text descriptions for screen readers.
