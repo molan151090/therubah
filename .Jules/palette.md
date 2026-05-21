@@ -1,0 +1,3 @@
+## 2025-05-21 - Improving Keyboard Accessibility and Navigation Context
+**Learning:** Adding a 'Skip to Content' link and `aria-current` attributes significantly improves the experience for keyboard and screen reader users by providing quick navigation and clear location context. High-contrast `focus-visible` rings are essential on dark backgrounds (like sidebars) for visual tracking of focus.
+**Action:** Always include a 'Skip to Content' link in the main layout and ensure active navigation items are marked with `aria-current`. Use `focus-visible` with contrasting colors for all interactive elements.
