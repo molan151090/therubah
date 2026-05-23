@@ -1,0 +1,3 @@
+## 2025-05-22 - [Sidebar Accessibility and Dashboard Polish]
+**Learning:** Interactive elements on dark backgrounds (like the sidebar) require high-contrast focus rings (e.g., `focus-visible:ring-white`) to ensure visibility during keyboard navigation. Pulsing status indicators using `animate-ping` provide effective "live" feedback for system status without needing complex animations.
+**Action:** Always apply `focus-visible:ring-white` or similar high-contrast rings when working on dark-themed components, and use pulsing indicators for "Online/Active" states to enhance the sense of a live application.
