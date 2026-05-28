@@ -1,0 +1,3 @@
+## 2025-05-14 - Enhancing Dashboard Liveness and Navigation Accessibility
+**Learning:** Adding pulsing 'live' indicators to static system status badges provides immediate visual confirmation of system health, making the dashboard feel more dynamic and responsive. For sidebar navigation, ensuring high-contrast focus rings on dark backgrounds and using `aria-current="page"` significantly improves keyboard accessibility and screen reader orientation.
+**Action:** Always implement `animate-ping` for status indicators that represent real-time states and ensure `focus-visible:ring-white` is used for interactive elements on dark sidebar backgrounds to meet WCAG accessibility standards.
